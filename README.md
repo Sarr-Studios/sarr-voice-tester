@@ -6,7 +6,7 @@ Thanks for helping test **S.A.R.R Voice**. This repo has everything you need to 
 
 | Path | What it is |
 | --- | --- |
-| [`packages/SarrVoice.apk`](packages/SarrVoice.apk) | Android installer for S.A.R.R Voice (1.0 Official) |
+| [`packages/SarrVoice.apk`](packages/SarrVoice.apk) | Android installer for S.A.R.R Voice (**1.0 Beta**, build 37) |
 | [`ANDROID-INSTALL.md`](ANDROID-INSTALL.md) | Install the APK, set the bridge address, and use the app |
 | [`WINDOWS-SETUP.md`](WINDOWS-SETUP.md) | Install OpenCode Desktop, Node.js, whisper.cpp, and start the PC bridge on Windows 11 |
 | [`VPN-SETUP.md`](VPN-SETUP.md) | Connect the phone and PC on the same Wi-Fi, or over Tailscale / WireGuard |
@@ -19,6 +19,12 @@ Thanks for helping test **S.A.R.R Voice**. This repo has everything you need to 
 - **Android phone** with a microphone
 - **OpenCode Desktop** installed and working on the laptop (free)
 - About 15–20 minutes
+
+**This is a BETA build.** The Android app (`1.0 Beta`, build 37) shows a small BETA badge in the header and a faint BETA watermark behind the screen.
+
+## Choose your AI
+
+S.A.R.R Voice works with whatever AI you connect to OpenCode. For **ChatGPT**, open OpenCode, type `/connect`, choose **OpenAI**, then **Sign in with ChatGPT** (ChatGPT Plus or Pro) or paste an OpenAI API key, and pick a model with `/models`. Full steps are in [`WINDOWS-SETUP.md`](WINDOWS-SETUP.md#choose-your-ai-using-chatgpt).
 
 ## Setup order
 

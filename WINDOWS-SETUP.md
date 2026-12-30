@@ -27,6 +27,19 @@ opencode service status
 
 You should see an address like `http://127.0.0.1:28894`. If OpenCode won't stay running, reopen OpenCode Desktop and make sure the test chat works before continuing.
 
+### Choose your AI (using ChatGPT)
+
+S.A.R.R Voice does not lock you to one AI — it sends your question to OpenCode, and OpenCode answers with whichever model/provider **you** pick. If your tester uses **ChatGPT**, connect it in OpenCode:
+
+1. In the OpenCode chat/command box, type `/connect`.
+2. Choose **OpenAI**.
+3. Pick **Sign in with ChatGPT** (uses a **ChatGPT Plus or Pro** plan; a browser opens for sign-in and permission) — or choose **API key** and paste an OpenAI API key instead.
+4. After connecting, type `/models` and select an OpenAI model (or set it as the default in OpenCode).
+
+From a terminal this is the same as `opencode auth login openai`, then `/models` inside OpenCode.
+
+S.A.R.R Voice uses whatever model OpenCode answers with by default. To change it later, open OpenCode, select another model for the **Sarr Voice (phone)** session (or set your default model), and talk to Sarr again — no app or bridge reinstall needed.
+
 ---
 
 ## Step 2 — Install Node.js 20 or newer
