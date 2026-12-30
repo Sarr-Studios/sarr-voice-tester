@@ -1,0 +1,6 @@
+bridge/node_modules/
+bridge/workspace/
+bridge/bridge.json
+bridge/package-lock.json
+.DS_Store
+Thumbs.db

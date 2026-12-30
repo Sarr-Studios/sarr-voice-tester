@@ -1,0 +1,16 @@
+{
+  "name": "sarr-voice-bridge",
+  "version": "1.0.0",
+  "private": true,
+  "description": "PC bridge for the S.A.R.R Voice Android app (phone <-> OpenCode + Microsoft Edge TTS)",
+  "main": "sarr-bridge.mjs",
+  "scripts": {
+    "start": "node sarr-bridge.mjs"
+  },
+  "dependencies": {
+    "@andresaya/edge-tts": "^1.9.2"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
